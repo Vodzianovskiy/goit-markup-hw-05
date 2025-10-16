@@ -45,7 +45,7 @@
         </address>
       </div>
     </header>
-    
+
     <main>
       <section class="hero-section">
         <div class="container">
@@ -455,114 +455,112 @@
           </ul>
         </div>
 
-        <!--Subscribe-->
-        <div class="block_subscribe">
-          <form name="subscribe_input">
-            <p class="text_form">Subscribe</p>
-            <div class="move_button">
-              <input class="input_text" type="text" placeholder="Email" name="email" />
-              <button class="subscribe_button" type="submit">
-                Subscribe
-                <svg class="icon-send-footer" width="24" height="24">
-                  <use href="./images/icons.svg#icon-icon-send"></use>
-                </svg>
-              </button>
-            </div>
+        <div class="footer-subscribe">
+          <p class="footer-subscribe-title">Subscribe</p>
+          <form class="footer-subscribe-form">
+            <label class="footer-subscribe-label">
+              <input
+                class="footer-subscribe-input"
+                type="email"
+                name="email"
+                placeholder="E-mail"
+              />
+            </label>
+            <button class="footer-subscribe-button" type="submit">
+              Subscribe
+              <svg class="footer-subscribe-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-icon-send"></use>
+              </svg>
+            </button>
           </form>
         </div>
       </div>
     </footer>
 
-     <!--Modal-->
-      <div class="modal_bg is-open">
-        <div class="modal_main">
-          <div>
-            <button type="button" class="elips">
-            <svg class="icon-close" width="8" height="8">
-              <use href="./images/icons.svg#icon-close"></use>
-            </svg>
-            </button>
+    <!-- Modal -->
+    <div class="modal-backdrop is-open">
+      <div class="modal">
+        <button type="button" class="modal-close-button">
+          <svg class="modal-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <p class="modal-title">
+          Leave your contacts and we will call you back
+        </p>
+        <form class="modal-form">
+          <div class="modal-field">
+            <label class="modal-label" for="user-name">Name</label>
+            <div class="modal-input-wrapper">
+              <input
+                class="modal-input"
+                type="text"
+                id="user-name"
+                name="user-name"
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-person"></use>
+              </svg>
+            </div>
           </div>
-          <p class="text_modal_header">
-            Leave your contacts and we will call you back
-          </p>
-          <div class="modal_input">
-            <form name="modal_contact">
-              <div class="box_for_input">
-                <label for="name">Name</label>
-                <div class="input-wrapper">
-                  <input
-                    name="input_name"
-                    class="modal_input_text"
-                    type="text"
-                    id="name"
-                  />
-                  <svg class="icon" width="18" height="24">
-                    <use href="./images/icons.svg#icon-person"></use>
-                  </svg>
-                </div>
-              </div>
-              <div class="box_for_input">
-                <label for="phone">Phone</label>
-                <div class="input-wrapper">
-                  <input
-                    name="input_phone"
-                    class="modal_input_text"
-                    type="tel"
-                    id="phone"
-                  />
-                  <svg class="icon" width="18" height="24">
-                    <use href="./images/icons.svg#icon-phone"></use>
-                  </svg>
-                </div>
-              </div>
-              <div class="box_for_input">
-                <label for="email">Email</label>
-                <div class="input-wrapper">
-                  <input
-                    name="input_email"
-                    class="modal_input_text"
-                    type="email"
-                    id="email"
-                  />
-                  <svg class="icon" width="18" height="24">
-                    <use href="./images/icons.svg#icon-email"></use>
-                  </svg>
-                </div>
-              </div>
-              <div class="box_for_input">
-                <label class="text_comment" for="comment">Comment</label>
-                <textarea
-                  class="text_input_area"
-                  name="modal_text_area"
-                  id="comment"
-                  placeholder="Text input"
-                ></textarea>
-              </div>
-
-              <!--cheakbox-->
-              <div class="box_cheakbox">
-                <label class="checkbox-label">
-                  <input
-                    type="checkbox"
-                    name="privacy"
-                    id="privacy"
-                    class="checkbox-input"
-                  />
-                  <span class="checkbox-text">
-                    I accept the terms and conditions of the
-                    <a href="#" class="privacy">Privacy Policy</a>
-                  </span>
-                </label>
-              </div>
-
-              <!--button-->
-              <div class="button_modal_header">
-                <button class="modal_button_header" type="submit">Send</button>
-              </div>
-            </form>
+          <div class="modal-field">
+            <label class="modal-label" for="user-phone">Phone</label>
+            <div class="modal-input-wrapper">
+              <input
+                class="modal-input"
+                type="tel"
+                id="user-phone"
+                name="user-phone"
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-phone"></use>
+              </svg>
+            </div>
           </div>
-        </div>
+          <div class="modal-field">
+            <label class="modal-label" for="user-email">Email</label>
+            <div class="modal-input-wrapper">
+              <input
+                class="modal-input"
+                type="email"
+                id="user-email"
+                name="user-email"
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-email"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="modal-field-textarea">
+            <label class="modal-label" for="user-comment">Comment</label>
+            <textarea
+              class="modal-textarea"
+              id="user-comment"
+              name="user-comment"
+              placeholder="Text input"
+            ></textarea>
+          </div>
+          <div class="modal-checkbox">
+            <input
+              class="modal-checkbox-input visually-hidden"
+              type="checkbox"
+              id="user-privacy"
+              name="user-privacy"
+              value="true"
+            />
+            <label class="modal-checkbox-label" for="user-privacy">
+              <span class="modal-checkbox-custom">
+                <svg class="modal-checkbox-icon" width="10" height="8">
+                  <use href="./images/icons.svg#icon-check"></use>
+                </svg>
+              </span>
+              I accept the terms and conditions of the
+              <a class="modal-checkbox-link" href="#">Privacy Policy</a>
+            </label>
+          </div>
+          <button class="modal-submit-button" type="submit">Send</button>
+        </form>
       </div>
+    </div>
   </body>
 </html>
